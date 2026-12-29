@@ -9,8 +9,8 @@
       "es": "Hire & Scale with us"
     },
     "subtitle": {
-      "en": "Professionals based in Argentina and Latin America with senior-level experience in sales, marketing, and development for international companies.",
-      "es": "Profesionales con base en Argentina y LATAM con experiencia senior en ventas, marketing y desarrollo para empresas internacionales."
+      "en": "Professionals based in Argentina and Latin America with senior-level experience in development, cloud, ERP, design, sales and marketing for international companies.",
+      "es": "Profesionales con base en Argentina y LATAM con experiencia senior en desarrollo, cloud, ERP, diseño, ventas y marketing para empresas internacionales."
     }
   },
   "categories": [
@@ -47,6 +47,41 @@
       "name": {
         "en": "Automation",
         "es": "Automatización"
+      }
+    },
+    {
+      "id": "high-specialization",
+      "name": {
+        "en": "High Specialization",
+        "es": "Alta Especialización"
+      }
+    },
+    {
+      "id": "core-tech",
+      "name": {
+        "en": "Core Tech",
+        "es": "Core Tech"
+      }
+    },
+    {
+      "id": "design",
+      "name": {
+        "en": "Design",
+        "es": "Diseño"
+      }
+    },
+    {
+      "id": "enterprise",
+      "name": {
+        "en": "Enterprise",
+        "es": "Enterprise"
+      }
+    },
+    {
+      "id": "erp-crm",
+      "name": {
+        "en": "ERP / CRM",
+        "es": "ERP / CRM"
       }
     }
   ],
@@ -312,6 +347,318 @@
           "Desarrolló solo y desde cero un pipeline de detección de publicidad 24/7, que monitorea 16 canales de TV utilizando speech-to-text con Whisper y fingerprinting, ejecutándose sobre GPUs locales.",
           "Desarrolla agentes de ventas para WhatsApp utilizando LangGraph y LLM tool calling, conectados con catálogos de e-commerce y actualmente operativos para varias tiendas.",
           "Cuenta con un stack moderno de IA (LangGraph, LangChain, Gemini, OpenAI, pgvector), respaldado por una sólida base de ingeniería en Python, TypeScript y Go, además de experiencia en CI/CD sobre AWS y GCP."
+        ]
+      }
+    },
+    {
+      "id": "nicolas-c",
+      "firstName": "Nicolás",
+      "lastInitial": "C",
+      "category": "high-specialization",
+      "visible": true,
+      "photo": "photos/nicolas-c-glf2612.jpg",
+      "role": {
+        "en": "Senior Backend Engineer",
+        "es": "Senior Backend Engineer"
+      },
+      "highlights": {
+        "en": [
+          "10+ years building scalable platforms, APIs, microservices and data-driven solutions across fintech, e-commerce, telecom, education and enterprise.",
+          "Strong Python stack (FastAPI, Django, SQLAlchemy) on cloud architectures with AWS, Docker, PostgreSQL and MySQL.",
+          "Delivered internal Google projects (via Virtusa) and led backend strategy and the Iterable integration across multiple teams at REVI.",
+          "Recognized for technical leadership: code reviews, mentoring, testing standards and smoother onboarding for engineering teams."
+        ],
+        "es": [
+          "Más de 10 años construyendo plataformas escalables, APIs, microservicios y soluciones basadas en datos para fintech, e-commerce, telecomunicaciones, educación y entornos enterprise.",
+          "Stack sólido en Python (FastAPI, Django, SQLAlchemy) sobre arquitecturas cloud con AWS, Docker, PostgreSQL y MySQL.",
+          "Desarrolló proyectos internos para Google (vía Virtusa) y lideró la estrategia de backend y la integración de Iterable entre varios equipos en REVI.",
+          "Reconocido por su liderazgo técnico: revisiones de código, mentoría, estándares de testing y mejores procesos de onboarding."
+        ]
+      }
+    },
+    {
+      "id": "javier-g",
+      "firstName": "Javier",
+      "lastInitial": "G",
+      "category": "high-specialization",
+      "visible": true,
+      "photo": "photos/javier-g-glf2612.jpg",
+      "role": {
+        "en": "Cloud/DevOps Engineer",
+        "es": "Cloud/DevOps Engineer"
+      },
+      "highlights": {
+        "en": [
+          "15+ years in cloud architecture, DevOps and infrastructure automation on Azure and AWS.",
+          "Designs scalable environments with Terraform (Infrastructure as Code), Kubernetes/AKS and CI/CD pipelines in Azure DevOps and GitHub Actions.",
+          "Has worked with Valtech, Cognizant, Globant and Logicalis, and in Microsoft Premier Support for LATAM.",
+          "Led Azure migrations and enterprise cloud transformations for banking, insurance, government, oil & gas and technology clients."
+        ],
+        "es": [
+          "Más de 15 años en arquitectura cloud, DevOps y automatización de infraestructura sobre Azure y AWS.",
+          "Diseña entornos escalables con Terraform (Infrastructure as Code), Kubernetes/AKS y pipelines de CI/CD en Azure DevOps y GitHub Actions.",
+          "Trabajó en Valtech, Cognizant, Globant y Logicalis, y en Microsoft Premier Support para LATAM.",
+          "Lideró migraciones a Azure y transformaciones cloud para clientes de banca, seguros, gobierno, oil & gas y tecnología."
+        ]
+      }
+    },
+    {
+      "id": "sebastian-a",
+      "firstName": "Sebastian",
+      "lastInitial": "A",
+      "category": "core-tech",
+      "visible": true,
+      "photo": "photos/sebastian-a-glf2612.jpg",
+      "role": {
+        "en": "DevOps & Backend Engineer (Go · Kubernetes)",
+        "es": "Ingeniero DevOps y Backend (Go · Kubernetes)"
+      },
+      "highlights": {
+        "en": [
+          "8+ years building production systems at scale, with primary expertise in Go and distributed architectures (CQRS, DDD, event-driven).",
+          "Architected a real-time video analytics engine in Go processing IoT events with sub-100 ms latency, integrated with AWS IoT Core and Kafka.",
+          "Built Vinil-Hub, Argentina’s first vinyl marketplace, and designed subscription billing systems; full-stack capable with React and Next.js.",
+          "Working remotely with US companies since 2019, with strong CI/CD experience across Buildkite, Jenkins and GitHub Actions."
+        ],
+        "es": [
+          "Más de 8 años construyendo sistemas productivos a escala, especializado en Go y arquitecturas distribuidas (CQRS, DDD, event-driven).",
+          "Diseñó un motor de analítica de video en tiempo real en Go, con latencia menor a 100 ms, integrado con AWS IoT Core y Kafka.",
+          "Construyó Vinil-Hub, el primer marketplace de vinilos de Argentina, y diseñó sistemas de facturación por suscripción; perfil full-stack con React y Next.js.",
+          "Trabaja en forma remota con empresas de EE. UU. desde 2019, con experiencia en CI/CD con Buildkite, Jenkins y GitHub Actions."
+        ]
+      }
+    },
+    {
+      "id": "juan-pablo-b",
+      "firstName": "Juan Pablo",
+      "lastInitial": "B",
+      "category": "core-tech",
+      "visible": true,
+      "photo": "photos/juan-pablo-b-glf2612.jpg",
+      "role": {
+        "en": "Senior Backend Engineer",
+        "es": "Senior Backend Engineer"
+      },
+      "highlights": {
+        "en": [
+          "6+ years designing scalable backend systems, event-driven architectures and cloud data pipelines, mainly on Azure.",
+          "Skilled in NestJS, TypeScript, Python and Java, with a focus on clean architecture, domain-driven design and test-driven development.",
+          "Led an event-driven property data pipeline for a US real-estate client and built clinical data pipelines on Azure Databricks for GSK.",
+          "Works across the full stack, from React and Next.js to Docker, Kubernetes and CI/CD, and explores AI and agentic workflows for product teams."
+        ],
+        "es": [
+          "Más de 6 años diseñando sistemas backend escalables, arquitecturas orientadas a eventos y pipelines de datos en la nube, principalmente en Azure.",
+          "Maneja NestJS, TypeScript, Python y Java, con foco en clean architecture, domain-driven design y test-driven development.",
+          "Lideró un pipeline de datos inmobiliarios orientado a eventos para un cliente de EE. UU. y construyó pipelines de datos clínicos en Azure Databricks para GSK.",
+          "Trabaja en todo el stack, de React y Next.js a Docker, Kubernetes y CI/CD, y explora flujos de IA y sistemas agénticos para equipos de producto."
+        ]
+      }
+    },
+    {
+      "id": "nazareno-s",
+      "firstName": "Nazareno",
+      "lastInitial": "S",
+      "category": "core-tech",
+      "visible": true,
+      "photo": "photos/nazareno-s-glf2612.jpg",
+      "role": {
+        "en": "Front End Developer",
+        "es": "Desarrollador Front End"
+      },
+      "highlights": {
+        "en": [
+          "Front-end developer with deep ReactJS experience, from Preact class components to React hooks with Redux, Redux-Thunk and Redux-Saga.",
+          "Has taken on Technical Leader and Front-End Technical Lead roles at IncluIT / Avenga, including a year as a full-stack developer with Node.js.",
+          "Recently worked on a micro-frontends architecture and end-to-end testing with Cypress and Cucumber.",
+          "At Globant, helped migrate and build high-performance news sites for Tribune Company and a payment-processing web app."
+        ],
+        "es": [
+          "Desarrollador front end con amplia experiencia en ReactJS, desde componentes de clase con Preact hasta hooks de React con Redux, Redux-Thunk y Redux-Saga.",
+          "Asumió roles de Technical Leader y Front-End Technical Lead en IncluIT / Avenga, incluido un año como desarrollador full-stack con Node.js.",
+          "Participó en la implementación de una arquitectura de micro-frontends y en tests end-to-end con Cypress y Cucumber.",
+          "En Globant trabajó en la migración y creación de sitios de alto rendimiento para Tribune Company y en una web app de procesamiento de pagos."
+        ]
+      }
+    },
+    {
+      "id": "federico-d",
+      "firstName": "Federico",
+      "lastInitial": "D",
+      "category": "core-tech",
+      "visible": true,
+      "photo": "photos/federico-d-glf2612.jpg",
+      "role": {
+        "en": "Principal Quality Engineer",
+        "es": "Principal Quality Engineer"
+      },
+      "highlights": {
+        "en": [
+          "Senior QA Lead with 7+ years building quality practices in streaming, e-commerce, fintech, logistics and mobile products.",
+          "Validated products for Disney, HBO, Paramount, Uber, Rolex and Audi, leading QA teams of up to 5 people.",
+          "Turns QA into a structured practice: testing strategy, release gates, defect prevention, quality metrics and API testing.",
+          "Uses AI-assisted test automation (Playwright and Claude); directs the Software Quality program at UNTREF and has trained 2,000+ QA professionals."
+        ],
+        "es": [
+          "Senior QA Lead con más de 7 años construyendo prácticas de calidad en streaming, e-commerce, fintech, logística y productos móviles.",
+          "Validó productos para Disney, HBO, Paramount, Uber, Rolex y Audi, liderando equipos de QA de hasta 5 personas.",
+          "Transforma el QA en una práctica estructurada: estrategia de testing, release gates, prevención de defectos, métricas de calidad y testing de APIs.",
+          "Aplica automatización de testing asistida por IA (Playwright y Claude); dirige el Diplomado en Calidad de Software de UNTREF y capacitó a más de 2.000 profesionales de QA."
+        ]
+      }
+    },
+    {
+      "id": "luna-s",
+      "firstName": "Luna",
+      "lastInitial": "S",
+      "category": "marketing-growth",
+      "visible": true,
+      "photo": "photos/luna-s-glf2612.jpg",
+      "role": {
+        "en": "Growth Lead",
+        "es": "Growth Lead"
+      },
+      "highlights": {
+        "en": [
+          "Social media manager and content strategist with hands-on experience across 10+ brands in 4 countries.",
+          "Grew a TikTok account from 0 to 14,000 followers with 3M+ views in one month, and managed corporate Instagram pages with 33K+ followers.",
+          "Skilled in organic growth, paid media (Meta Ads, Google Ads), search arbitrage, AI content creation and SEO for AI.",
+          "Currently heads marketing strategy and project management at a B2B agency, combining strategic vision with hands-on execution."
+        ],
+        "es": [
+          "Social media manager y estratega de contenidos con experiencia práctica en más de 10 marcas de 4 países.",
+          "Llevó una cuenta de TikTok de 0 a 14.000 seguidores con más de 3 millones de vistas en un mes, y gestionó cuentas corporativas de Instagram con más de 33.000 seguidores.",
+          "Especializada en crecimiento orgánico, paid media (Meta Ads, Google Ads), search arbitrage, creación de contenido con IA y SEO para IA.",
+          "Hoy lidera la estrategia de marketing y la gestión de proyectos en una agencia B2B, combinando visión estratégica con ejecución."
+        ]
+      }
+    },
+    {
+      "id": "agustin-d",
+      "firstName": "Agustín",
+      "lastInitial": "D",
+      "category": "design",
+      "visible": true,
+      "photo": "photos/agustin-d-glf2612.jpg",
+      "role": {
+        "en": "Graphic Designer",
+        "es": "Graphic Designer"
+      },
+      "highlights": {
+        "en": [
+          "Advertising professional specialized in multimedia design, with experience at digital agencies and international brands.",
+          "Designs ads and organic content for clients such as Aeroméxico, Callebaut and McCain, managing 7 to 8 clients per month.",
+          "Covers digital marketing, UX/UI (Figma, Framer), email marketing, motion graphics and e-commerce.",
+          "Integrates generative AI tools (Kling, Veo, Firefly) with the full Adobe Creative Suite in daily production."
+        ],
+        "es": [
+          "Publicista especializado en diseño multimedia, con experiencia en agencias digitales y marcas internacionales.",
+          "Diseña anuncios y contenido orgánico para clientes como Aeroméxico, Callebaut y McCain, gestionando entre 7 y 8 clientes por mes.",
+          "Cubre marketing digital, UX/UI (Figma, Framer), email marketing, motion graphics y e-commerce.",
+          "Integra herramientas de IA generativa (Kling, Veo, Firefly) con todo el Adobe Creative Suite en la producción diaria."
+        ]
+      }
+    },
+    {
+      "id": "jose-david-c",
+      "firstName": "José David",
+      "lastInitial": "C",
+      "category": "enterprise",
+      "visible": true,
+      "photo": "photos/jose-david-c-glf2612.jpg",
+      "role": {
+        "en": "Salesforce B2C Commerce Cloud Developer",
+        "es": "Salesforce B2C Commerce Cloud Developer"
+      },
+      "highlights": {
+        "en": [
+          "Certified Salesforce B2C Commerce Architect and Developer with 5 years building enterprise e-commerce, including Technical Lead and Architect roles.",
+          "Worked on SiteGenesis and SFRA projects across North America, LATAM, Europe, Asia and the Middle East: multi-currency, multi-locale and multi-brand sites.",
+          "Led an eight-developer team in a re-platforming to SFCC that launched six sites serving about 50,000 customers per day.",
+          "Integrates payment gateways, OMS, ERP, PIM and Salesforce clouds via SOAP/REST and OCAPI, with CI/CD pipelines."
+        ],
+        "es": [
+          "Arquitecto y desarrollador certificado en Salesforce B2C Commerce, con 5 años construyendo e-commerce enterprise, incluidos roles de Technical Lead y Technical Architect.",
+          "Trabajó en proyectos SiteGenesis y SFRA en Norteamérica, LATAM, Europa, Asia y Medio Oriente, con sitios multimoneda, multiidioma y multimarca.",
+          "Lideró un equipo de ocho desarrolladores en una migración a SFCC que lanzó seis sitios con unos 50.000 clientes por día.",
+          "Integra pasarelas de pago, OMS, ERP, PIM y nubes de Salesforce mediante SOAP/REST y OCAPI, con pipelines de CI/CD."
+        ]
+      }
+    },
+    {
+      "id": "nicolas-m",
+      "firstName": "Nicolás",
+      "lastInitial": "M",
+      "category": "enterprise",
+      "visible": true,
+      "photo": "photos/nicolas-m-glf2612.jpg",
+      "role": {
+        "en": "Senior Odoo Developer",
+        "es": "Senior Odoo Developer"
+      },
+      "highlights": {
+        "en": [
+          "Senior Odoo developer experienced in the analysis, design, development and testing of custom ERP modules.",
+          "Strong background across multiple Odoo versions (11 to 13 Enterprise and later), including module migrations between versions.",
+          "Integrates Odoo with external services through REST APIs and optimizes PostgreSQL performance.",
+          "Part of an international remote team at much. GmbH (Germany) since 2021; Information Systems Engineer (UTN)."
+        ],
+        "es": [
+          "Desarrollador senior de Odoo con experiencia en análisis, diseño, desarrollo y testing de módulos ERP a medida.",
+          "Sólida experiencia en múltiples versiones de Odoo (de la 11 a la 13 Enterprise y posteriores), incluida la migración de módulos entre versiones.",
+          "Integra Odoo con servicios externos mediante APIs REST y optimiza el rendimiento de PostgreSQL.",
+          "Forma parte de un equipo remoto internacional en much. GmbH (Alemania) desde 2021; Ingeniero en Sistemas de Información (UTN)."
+        ]
+      }
+    },
+    {
+      "id": "nicolas-v",
+      "firstName": "Nicolas",
+      "lastInitial": "V",
+      "category": "erp-crm",
+      "visible": true,
+      "photo": "photos/nicolas-v-glf2612.jpg",
+      "role": {
+        "en": "Senior NetSuite Developer",
+        "es": "Senior NetSuite Developer"
+      },
+      "highlights": {
+        "en": [
+          "5 years across the full NetSuite delivery cycle: custom development with all 8 SuiteScript types, REST and EDI integrations, WMS and production support.",
+          "Broad LATAM tax localization experience in Argentina, Mexico, Chile, Peru and Brazil, including AFIP and CFDI e-invoicing.",
+          "Cut a critical batch process from 30–90 minutes to 5–8 minutes and merged 140+ PRs as code integrator in a team of about 25 developers.",
+          "Applies AI-assisted development with Claude Code and MCP servers."
+        ],
+        "es": [
+          "5 años en todo el ciclo de entrega de NetSuite: desarrollo a medida con los 8 tipos de SuiteScript, integraciones REST y EDI, WMS y soporte productivo.",
+          "Amplia experiencia en localización fiscal LATAM en Argentina, México, Chile, Perú y Brasil, incluida la facturación electrónica AFIP y CFDI.",
+          "Redujo un batch crítico de 30-90 minutos a 5-8 minutos e integró más de 140 PRs como code integrator en un equipo de unos 25 desarrolladores.",
+          "Aplica desarrollo asistido por IA con Claude Code y servidores MCP."
+        ]
+      }
+    },
+    {
+      "id": "joseph-q",
+      "firstName": "Joseph",
+      "lastInitial": "Q",
+      "category": "erp-crm",
+      "visible": true,
+      "photo": "photos/joseph-q-glf2612.jpg",
+      "role": {
+        "en": "NetSuite Functional Consultant",
+        "es": "NetSuite Functional Consultant"
+      },
+      "highlights": {
+        "en": [
+          "5+ years implementing, supporting and optimizing accounting, financial and operational processes in NetSuite.",
+          "Accountant by training; has worked with companies across industries in Argentina, Chile and other LATAM countries, including Kavak.",
+          "Configures Advanced Financials, Multibook, Intercompany, Order Management, Procurement and Inventory, plus SuiteAnalytics reporting.",
+          "Leads accounting migrations, designs P&L and consolidation reports, trains key users and provides post-go-live support."
+        ],
+        "es": [
+          "Más de 5 años implementando, dando soporte y optimizando procesos contables, financieros y operativos en NetSuite.",
+          "Contador de formación; trabajó con empresas de distintas industrias en Argentina, Chile y otros países de LATAM, incluida Kavak.",
+          "Configura Advanced Financials, Multibook, Intercompany, Order Management, Procurement e Inventory, además de reportes en SuiteAnalytics.",
+          "Lidera migraciones contables, diseña reportes de P&L y consolidación, capacita a usuarios clave y brinda soporte post go-live."
         ]
       }
     }
